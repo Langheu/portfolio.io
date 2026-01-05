@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Marcel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <header>
+        <nav>
+            <div class="logo"><span class="highlight">LANGHEU</span> MARCEL</div>
+            <h5>
+            <ul class="nav-links">
+                <li><a href="index.html">ACCUEIL</a></li>
+                <li><a href="about.html">A PROPOS</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="projects.html">PROJETS</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+              
+            </ul>
+            </h5>
+        </nav>
+    </header>
+
+    <section class="container">
+       
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2 style="margin-bottom: 20px;"></h2><br>
+                <p><i class="fas fa-envelope highlight"></i> &nbsp; ahmatlangheu@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt highlight"></i> &nbsp; Lomé, Togo</p>
+            </div>
+         <div class="page-header">
+            <h1 class="outline-text">Discutons de  <span class="highlight">votre projet</span></h1><br>
+        </div>
+            <form id="contact-form" class="styled-form">
+        <div class="form-row">
+        <div class="floating-group">
+            <input type="text" id="name" name="name" placeholder=" " required>
+            <label for="name">NOM COMPLET</label>
+        </div>
+        
+        <div class="floating-group">
+            <input type="email" id="email" name="email" placeholder=" " required>
+            <label for="email">ADRESSE EMAIL</label>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label style="font-size: 0.7rem; color: var(--primary); margin-bottom: 5px; display: block;">SUJET DU PROJET</label>
+        <select id="subject" name="subject">
+            <option value="infrastructure">Infrastructure Réseau</option>
+            <option value="dev">Développement Web/Mobile</option>
+            <option value="security">Audit Cybersécurité</option>
+        </select>
+    </div><br>
+
+    <div class="floating-group">
+        <textarea id="message" name="message" rows="6" placeholder=" " required></textarea>
+        <label for="message">VOTRE MESSAGE</label>
+    </div>
+
+    <button type="submit" class="btn-primary full-width">
+        ENVOYER LA DEMANDE <i class="fas fa-paper-plane"></i>
+    </button>
+</form>
+<div class="form-social-links">
+</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <div class="logo">
+                <span class="highlight">//</span>
+                <span class="letter">L</span><span class="letter">A</span><span class="letter">N</span><span class="letter">G</span><span class="letter">H</span><span class="letter">E</span><span class="letter">U</span>
+            </div>
+            <p>Ingénieur Développeur Web & Mobile, spécialisé dans la création d'interfaces haute performance.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>NAVIGATION</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h4>RÉSEAUX</h4>
+            <div class="social-wrapper">
+        <a href="https://facebook.com/marcel.ahmat.5" class="social-circle" target="_blank" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="social-circle" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://tiktok.com/@markoff" class="social-circle" target="_blank" title="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/22871990400" class="social-circle" target="_blank" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 LANGHEU MARCEL | Tous droits réservés.</p>
+    </div>
+</footer>
+</body>
+</html>
